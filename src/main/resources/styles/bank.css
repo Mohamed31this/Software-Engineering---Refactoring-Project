@@ -1,0 +1,43 @@
+.root {
+    -fx-font-size: 13px;
+}
+
+.login {
+    -fx-background-color: linear-gradient(to bottom, #ffffff, #e8eef7);
+    -fx-border-color: #333333;
+}
+
+.title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f3c88;
+}
+
+.status-bar {
+    -fx-background-color: #1f3c88;
+}
+
+.status-bar .label {
+    -fx-text-fill: white;
+}
+
+.balance {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell .negative {
+    -fx-text-fill: #c62828;
+}
+
+.table-row-cell:selected .negative {
+    -fx-text-fill: #80deea;
+}
+
+.tab-pane {
+    -fx-background-color: transparent;
+}
+
+.tab-pane > .tab-content-area {
+    -fx-background-color: -fx-background;
+}
